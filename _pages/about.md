@@ -2,23 +2,24 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>
+subtitle: M.S. Computer Science · Stony Brook University
 
 profile:
-  align: left
-  image:  visa_photo_1mb.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p></p>
+  align: right
+  image: dongjae-wolfie.webp
+  image_circular: false
 
-news: true # includes a list of news items
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+news: false
+selected_papers: false
+social: true
+featured_projects: true
 ---
-👋 Hello, I’m Dongjae Seo.
 
-I work on machine learning for healthcare, with a focus on **representation learning and robustness in clinical data**. My recent research examined sleep-stage classification from physiological time-series, where I analyzed polysomnography (PSG) signals to study how representation choices affect model behavior on long, noisy recordings.
+Hi, I'm Dongjae Seo, an M.S. student in Computer Science at **Stony Brook University** and a graduate researcher in the **Photon Intelligence Lab**, advised by Prof. Akshat Dave.
 
-Previously, I was a research intern at **Seoul National University**, working on foundation-model-based approaches for sleep-stage modeling. I completed a five-year integrated **B.Tech & M.Tech in Engineering Design at IIT Madras**, where I conducted research at the Medical Imaging & Reconstruction Lab on CT-based pancreas segmentation for chronic pancreatitis and downstream imaging feature analysis.
+My interests are in **computational imaging, computer vision, and machine learning**. I am currently working on diffuse optical tomography, exploring physics-based imaging and inverse reconstruction from optical measurements.
 
-My research interests lie in **robust machine learning and representation learning for healthcare data**, particularly settings where data quality, structure, and supervision vary across environments.
+Previously, I was a research intern at Seoul National University's AIoT Lab, where I worked on sleep-stage classification using time-series foundation models and sequence modeling. I earned my B.Tech in Engineering Design and M.Tech in Automotive Engineering at IIT Madras, where my research focused on medical image segmentation and radiomics.
+
+I am interested in Summer 2027 internship opportunities in computer vision, machine learning, and software engineering.
+

@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Image Captioning
+description: CNN–RNN caption generation with greedy and beam-search decoding.
 img: assets/img/caption.jpg
 importance: 1
 category: personal

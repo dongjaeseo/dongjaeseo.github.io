@@ -1,8 +1,10 @@
 ---
 layout: page
-title: CT-based Pancreas Segmentation for Chronic Pancreatitis Studies
+title: Pancreas Segmentation and Radiomics
+description: 3D CT segmentation and radiomic analysis for chronic pancreatitis.
 img: assets/img/chronic pancreatitis.jpg
-importance: 1
+importance: 2
+featured: true
 category: research
 # related_publications: false
 ---
@@ -24,7 +26,7 @@ The pipeline includes:
 - Postprocessing and 3D visualization  
 - Radiomic feature extraction  
 
-Slides and the final project report are included in this repository.
+Project slides summarize the approach and experiments.
 
 ---
 

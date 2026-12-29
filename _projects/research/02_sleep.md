@@ -1,14 +1,16 @@
 ---
 layout: page
-title: Sleep Stage Classification using General Time Series Foundation Mode
+title: Sleep Stage Classification with Foundation Models
+description: MOMENT and Mamba sequence modeling for physiological time-series.
 img: assets/img/sleep.jpg
-importance: 0
+importance: 1
+featured: true
 category: research
 # related_publications: false
 ---
 
 This project explores sleep stage classification using the **MOMENT Time Series Foundation Model** on **PhysioNet PSG data**, and compares its performance with **SleepFM**, a model specialized for sleep staging.  
-This work is ongoing as part of my research internship at Seoul National University.
+Completed during my research internship at Seoul National University (Jul–Dec 2025).
 
 ---
 

@@ -27,8 +27,9 @@ layout: default
           {% endif %}
           {% capture sizes %}(min-width: {{site.max_width}}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
       30vw, 95vw"{% endcapture %}
+          {% capture profile_alt %}{{ site.first_name }} {{ site.last_name }}{% endcapture %}
           {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
+            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=profile_alt
             cache_bust=true
           %}
         {% endif %}
@@ -71,6 +72,28 @@ layout: default
 
         <div class="contact-note">{{ site.contact_note }}</div>
       </div>
+    {% endif %}
+
+    {% if page.featured_projects %}
+      {% assign featured_projects = site.projects | where: "featured", true | sort: "importance" %}
+      <section class="mt-4 projects">
+        <h2>Selected projects</h2>
+        <div class="row row-cols-1 row-cols-md-3">
+          {% for project in featured_projects %}
+            <div class="col mb-3">
+              <a href="{{ project.url | relative_url }}">
+                <div class="card h-100 hoverable">
+                  <div class="card-body">
+                    <h3 class="card-title h5">{{ project.title }}</h3>
+                    <p class="card-text">{{ project.description }}</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+          {% endfor %}
+        </div>
+        <p><a href="{{ '/projects/' | relative_url }}">View all projects</a></p>
+      </section>
     {% endif %}
 
     {% if site.newsletter.enabled and site.footer_fixed %}

@@ -1,17 +1,18 @@
 ---
 layout: page
-title: Lane Detection and Steering Angle Calculation using Mask-RCNN
+title: Lane Detection and Steering Estimation
+description: Team prototype using Mask R-CNN, camera data collection, and Jetson Nano.
 img: assets/img/lane_detect2.jpg
 importance: 0
 category: personal
 # related_publications: false
 ---
 
-This project implements a full pipeline for lane detection using both  
+This 2021 team project explored a lane-detection and steering-estimation prototype using both  
 **traditional computer vision techniques** (calibration, perspective transform, thresholding)  
 and **deep learning–based instance segmentation** (Mask R-CNN).  
 
-The model detects lane regions frame-by-frame and extracts the **steering angle** based on the lane geometry.
+The prototype estimates steering angle from detected lane geometry. Our team also assembled the setup and collected camera data using a Jetson Nano.
 
 ---
 
